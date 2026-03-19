@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 3\\PELICULAS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2875B969-E5B8-4342-918E-FD8374BF7220}|PELICULAS\\PELICULAS.csproj|C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 3\\PELICULAS\\peliculas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2875B969-E5B8-4342-918E-FD8374BF7220}|PELICULAS\\PELICULAS.csproj|solutionrelative:peliculas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2875B969-E5B8-4342-918E-FD8374BF7220}|PELICULAS\\PELICULAS.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 3\\peliculas\\peliculas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2875B969-E5B8-4342-918E-FD8374BF7220}|PELICULAS\\PELICULAS.csproj|solutionrelative:peliculas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 3\\PELICULAS\\PELICULAS\\Form1.cs",
+              "RelativeDocumentMoniker": "PELICULAS\\Form1.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 3\\PELICULAS\\PELICULAS\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "PELICULAS\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T16:39:54.938Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 3\\PELICULAS\\PELICULAS\\Form1.cs",
+              "RelativeDocumentMoniker": "PELICULAS\\Form1.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 3\\PELICULAS\\PELICULAS\\Form1.cs",
+              "RelativeToolTip": "PELICULAS\\Form1.cs",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAAAMsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T22:06:56.293Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
